@@ -1,6 +1,4 @@
-Welcome to the capac wiki!
-
-Here will be listed the project requirements:
+# WIKI
 Main Functionalities:
 1. Matchmacking - Server
 2. User Registrations
