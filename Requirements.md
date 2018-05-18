@@ -2,7 +2,7 @@
 Main Functionalities:
 
 1. Matchmacking - Server
-1. User login1. 
+1. User login
 1. User Registrations
 1. Notifications
 1. Create Events
