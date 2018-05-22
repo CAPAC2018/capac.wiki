@@ -10,6 +10,6 @@ Main Functionalities:
 1. Leaderborads
 1. Activities List(Define)
 1. Friend Request(Connect with Facebook for friends list)
-1. Chat
+1. [Chat](https://github.com/CAPAC2018/capac/wiki/Chat)
 1. Feedback(eg. propose new category)
 1. Search function
