@@ -1,1 +1,0 @@
-This is the server application that will be responsible with the matchmaking process
