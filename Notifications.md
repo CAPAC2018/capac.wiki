@@ -1,3 +1,5 @@
+We will use push notifications to show the server events in real-time to the users.
+
 A notification will appear when:
    *  a match is made
    *  your team is complete
