@@ -1,10 +1,10 @@
 # WIKI
 Main Functionalities:
 
-1. [Matchmaking](https://github.com/CAPAC2018/capac/wiki/Matchmaking-Server)
+1. [Matchmaking](../Matchmaking-Server)
 1. User login
 1. User Registrations
-1. [Notifications](https://github.com/CAPAC2018/capac/wiki/Notifications)
+1. [Notifications](../Notifications)
 1. Create Events
 1. Reports/User Level
 1. Leaderboards
