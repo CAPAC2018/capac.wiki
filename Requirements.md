@@ -3,7 +3,7 @@ Main Functionalities:
 
 1. [Matchmaking](../Matchmaking-Server)
 1. [User Login](https://github.com/CAPAC2018/capac/wiki/User-Login)
-1. User Registrations
+1. User Registration
 1. [Notifications](../Notifications)
 1. Create Events
 1. Reports/User Level
