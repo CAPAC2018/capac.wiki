@@ -1,7 +1,7 @@
 # WIKI
 Main Functionalities:
 
-1. [Matchmaking](../Matchmaking-Server)
+1. [Matchmaking](../wiki/Matchmaking-Server)
 1. [User Login](../User-Login)
 1. [User Registration](../User-Registration)
 1. [Notifications](../Notifications)
