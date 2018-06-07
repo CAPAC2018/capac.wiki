@@ -1,0 +1,10 @@
+In order to prevent possible inappropriate behaviour between IRL-meeting users, a reporting system should be implemented.
+
+To start, after every match/event, the participating users must fill in a short event report sheet that will contain the following, before being able to create/participate in another one:
+
+* A list with all the users will show up, and to the right of each of them (Except the organizer, because he will need internet connection so the app can detect if he arrived at the correct place. This feature also prevents the so-called "level farmers", and so not all the participants require their phones or cellular data, therefore giving them the ability of filling in the report sheet at home.) will be a 'tick' and a 'cross', meaning if the user showed up or not. 
+* If the user is given a 'tick', 4 other icons will appear: 'friendly' icon, a 'neutral' icon, a 'negative' icon, and a 'report' icon. If a user is commended with a 'friendly', his level will be increased by a certain amount (+100, +150 if the user organized the event). If he's commended with 'neutral', his level will be increased by a smaller amount (+20). If he's commended with a 'negative', it will be decreased by a certain amount (-300, -500 if the user organized it). 
+* If 'report' is selected, the user can add a detailed description of his complaint, and if present, even proof of it. These reports will be analyzed manually, and based on the gravity of the situation, they'll be given a ban for a reasonable amount of time.
+* If the user is given 'crosses' by multiple users, the user is given a short ban, but the period will increase if it happens multiple times.
+
+If it's the case that the organizer doesn't show up to the match, he'll be automatically banned for an extended period of time, depending on how many users he "dumped".
