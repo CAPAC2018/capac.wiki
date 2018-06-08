@@ -1,0 +1,3 @@
+ * In the side bar there will be along with the options menu, a "Send Feedback" option.
+ * After using the app, the user will get a notification with "If you like our app, rate us and let us know!"( for example ) and the user can give us between one and five stars.(?)  
+ * At the end of the categories list( with the sports ) there will be an option with "propose new category". The message will be send to us and we can decide if we add or not that category.
