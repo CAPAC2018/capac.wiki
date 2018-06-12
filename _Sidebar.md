@@ -12,5 +12,7 @@
 * [Meeting Notes](https://github.com/CAPAC2018/capac/wiki/3.-Meeting-notes)
 * [Project Plan](https://github.com/CAPAC2018/capac/wiki/2.-Project-plan)
 * [Name Sugestions](https://github.com/CAPAC2018/capac/wiki/Name---suggestions)
+* [Requirements](https://github.com/CAPAC2018/capac/wiki/1.-Requirements)
 # Miscelanious
 * [Page Flow](https://github.com/CAPAC2018/capac/wiki/UI-page-flow)
+* [App Description](https://github.com/CAPAC2018/capac/wiki)
