@@ -8,6 +8,7 @@
 * [Search](https://github.com/CAPAC2018/capac/wiki/Search-Function)
 * [User Login](https://github.com/CAPAC2018/capac/wiki/User-Login)
 * [User Registration](https://github.com/CAPAC2018/capac/wiki/User-Registration)
+* [App Architecture](https://github.com/CAPAC2018/capac/wiki/App-Architecture)
 # Oraganizational
 * [Meeting Notes](https://github.com/CAPAC2018/capac/wiki/3.-Meeting-notes)
 * [Project Plan](https://github.com/CAPAC2018/capac/wiki/2.-Project-plan)
