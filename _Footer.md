@@ -1,0 +1,17 @@
+* SportSpace
+* TeamField
+* Sportivents
+* Sportmates
+* Smatch
+* Sporteam
+* SportWings
+* Sportiwave
+* SunSport
+* SilkSports
+* Sportship
+* IceSport
+* Sportleads
+* Sportline
+* MasterSports
+* KiteSport
+* SportGlow
